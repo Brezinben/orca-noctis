@@ -1,0 +1,133 @@
+{
+  "manifestVersion": 2,
+  "id": "noctis",
+  "name": "Noctis for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "The eleven Noctis color themes by Liviu Schera, with matching syntax and terminal colors.",
+  "license": "MIT",
+  "repository": "https://github.com/Brezinben/orca-noctis",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "noctis-lux",
+        "title": "Noctis Lux",
+        "path": "themes/noctis-lux.json"
+      },
+      {
+        "id": "noctis-hibernus",
+        "title": "Noctis Hibernus",
+        "path": "themes/noctis-hibernus.json"
+      },
+      {
+        "id": "noctis-lilac",
+        "title": "Noctis Lilac",
+        "path": "themes/noctis-lilac.json"
+      },
+      {
+        "id": "noctis",
+        "title": "Noctis",
+        "path": "themes/noctis.json"
+      },
+      {
+        "id": "noctis-azureus",
+        "title": "Noctis Azureus",
+        "path": "themes/noctis-azureus.json"
+      },
+      {
+        "id": "noctis-bordo",
+        "title": "Noctis Bordo",
+        "path": "themes/noctis-bordo.json"
+      },
+      {
+        "id": "noctis-obscuro",
+        "title": "Noctis Obscuro",
+        "path": "themes/noctis-obscuro.json"
+      },
+      {
+        "id": "noctis-sereno",
+        "title": "Noctis Sereno",
+        "path": "themes/noctis-sereno.json"
+      },
+      {
+        "id": "noctis-uva",
+        "title": "Noctis Uva",
+        "path": "themes/noctis-uva.json"
+      },
+      {
+        "id": "noctis-viola",
+        "title": "Noctis Viola",
+        "path": "themes/noctis-viola.json"
+      },
+      {
+        "id": "noctis-minimus",
+        "title": "Noctis Minimus",
+        "path": "themes/noctis-minimus.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "noctis-lux",
+        "title": "Noctis Lux",
+        "path": "terminal/noctis-lux.json"
+      },
+      {
+        "id": "noctis-hibernus",
+        "title": "Noctis Hibernus",
+        "path": "terminal/noctis-hibernus.json"
+      },
+      {
+        "id": "noctis-lilac",
+        "title": "Noctis Lilac",
+        "path": "terminal/noctis-lilac.json"
+      },
+      {
+        "id": "noctis",
+        "title": "Noctis",
+        "path": "terminal/noctis.json"
+      },
+      {
+        "id": "noctis-azureus",
+        "title": "Noctis Azureus",
+        "path": "terminal/noctis-azureus.json"
+      },
+      {
+        "id": "noctis-bordo",
+        "title": "Noctis Bordo",
+        "path": "terminal/noctis-bordo.json"
+      },
+      {
+        "id": "noctis-obscuro",
+        "title": "Noctis Obscuro",
+        "path": "terminal/noctis-obscuro.json"
+      },
+      {
+        "id": "noctis-sereno",
+        "title": "Noctis Sereno",
+        "path": "terminal/noctis-sereno.json"
+      },
+      {
+        "id": "noctis-uva",
+        "title": "Noctis Uva",
+        "path": "terminal/noctis-uva.json"
+      },
+      {
+        "id": "noctis-viola",
+        "title": "Noctis Viola",
+        "path": "terminal/noctis-viola.json"
+      },
+      {
+        "id": "noctis-minimus",
+        "title": "Noctis Minimus",
+        "path": "terminal/noctis-minimus.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "author": {
+    "name": "Brezinben"
+  }
+}
